@@ -1,0 +1,5 @@
+# Virtual Environments
+tf_env/
+Training/tf_env/
+venv/
+.env/
